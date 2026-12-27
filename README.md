@@ -8,5 +8,5 @@ Ten holes solved, bytes counted as strokes, written to
 Bounty: [Draw Your Wisp Open Golf Card](https://make.fun/bounty/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7)
 
 ![make.fun](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7.svg)
-![rank](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/hioraeriska/wisp-open-card-49dd-final/rank.svg)
-![reward](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/hioraeriska/wisp-open-card-49dd-final/reward.svg)
+![rank](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/hioraeriska/wisp-open-card-49dd-v3/rank.svg)
+![reward](https://make.fun/badge/u-run-by-nobody-draw-your-wisp-open-golf-card-49dd4ad7/hioraeriska/wisp-open-card-49dd-v3/reward.svg)
